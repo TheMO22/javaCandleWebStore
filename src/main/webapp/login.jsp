@@ -6,7 +6,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sign in | ShoeStore</title>
+  <title>Sign in | CandleStore</title>
   <%-- Bootstrap provides responsive grids, cards, forms and utility classes. --%>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 </head>
@@ -16,7 +16,7 @@
   <%-- Bootstrap grid centers the login card and adapts to small screens. --%>
   <div class="row justify-content-center"><div class="col-md-7 col-lg-5">
     <div class="card border-0 shadow-sm rounded-4"><div class="card-body p-4 p-md-5">
-      <p class="text-primary fw-bold text-uppercase small">SOLE / ShoeStore</p>
+      <p class="text-primary fw-bold text-uppercase small">SOLE / CandleStore</p>
       <h1 class="h2 fw-bold">Welcome back</h1><p class="text-secondary">Sign in to manage your store.</p>
       <%-- LoginServlet redirects with error=1 when authentication fails. --%>
       <c:if test="${param.error eq '1'}"><div class="alert alert-danger" role="alert">Invalid username or password.</div></c:if>
@@ -29,6 +29,6 @@
     </div></div>
   </div></div>
 </main>
-<footer class="border-top bg-white py-3 text-center text-secondary small">ShoeStore &middot; Java Web Application</footer>
+<footer class="border-top bg-white py-3 text-center text-secondary small">CandleStore &middot; Java Web Application</footer>
 </body>
 </html>

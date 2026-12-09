@@ -1,0 +1,1 @@
+ALTER TABLE Product ADD Product_Image VARCHAR(500);

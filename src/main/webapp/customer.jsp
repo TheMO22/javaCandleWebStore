@@ -6,15 +6,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Customer management | ShoeStore</title>
+  <title>Customer management | CandleStore</title>
   <%-- Bootstrap provides responsive grids, cards, forms and utility classes. --%>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 </head>
 <body class="bg-body-tertiary d-flex flex-column min-vh-100">
-<%-- Context-relative links work even when the WAR is deployed under /shoestore. --%>
+<%-- Context-relative links work even when the WAR is deployed under /CandleStore. --%>
 <nav class="navbar navbar-dark bg-dark shadow-sm">
   <div class="container py-2 d-flex flex-wrap gap-3">
-    <a class="navbar-brand fw-bold" href="${pageContext.request.contextPath}/index.jsp">SOLE / ShoeStore</a>
+    <a class="navbar-brand fw-bold" href="${pageContext.request.contextPath}/index.jsp">Mos / CandleStore</a>
     <div class="d-flex flex-wrap align-items-center gap-3">
       <a class="text-white text-decoration-none" href="${pageContext.request.contextPath}/sneaker.jsp">Order</a>
       <a class="text-white text-decoration-none" href="${pageContext.request.contextPath}/customers">Customers</a>
@@ -49,6 +49,6 @@
     </form>
   </div></div>
 </main>
-<footer class="border-top bg-white py-3 text-center text-secondary small">ShoeStore &middot; Java Web Application</footer>
+<footer class="border-top bg-white py-3 text-center text-secondary small">CandleStore &middot; Java Web Application</footer>
 </body>
 </html>
