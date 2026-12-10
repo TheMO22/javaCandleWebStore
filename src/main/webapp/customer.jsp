@@ -16,7 +16,7 @@
   <div class="container py-2 d-flex flex-wrap gap-3">
     <a class="navbar-brand fw-bold" href="${pageContext.request.contextPath}/index.jsp">Mos / CandleStore</a>
     <div class="d-flex flex-wrap align-items-center gap-3">
-      <a class="text-white text-decoration-none" href="${pageContext.request.contextPath}/sneaker.jsp">Order</a>
+      <a class="text-white text-decoration-none" href="${pageContext.request.contextPath}/shop">Order Candles</a>
       <a class="text-white text-decoration-none" href="${pageContext.request.contextPath}/customers">Customers</a>
       <a class="text-white text-decoration-none" href="${pageContext.request.contextPath}/products">Products</a>
       <%-- POST invokes LogoutServlet rather than changing session state through a GET link. --%>

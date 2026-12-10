@@ -66,7 +66,7 @@
                             method="post" class="m-0">
                         <input type="hidden" name="action" value="remove">
                         <input type="hidden" name="productId"
-                               value="${line.product.ID}">
+                               value="<c:out value='${line.product.ID}'/>">
                         <button class="btn btn-sm btn-outline-danger" type="submit">
                           Remove
                         </button>
@@ -78,9 +78,25 @@
             </table>
           </div>
 
-          <h2 class="text-end mb-4">
-            Total: $<c:out value="${cartTotal}"/>
-          </h2>
+          <p class="text-secondary text-end mb-3">
+            Orders of 10 or more candles receive 10% off.
+          </p>
+
+          <div class="ms-auto" style="max-width: 360px;">
+            <div class="d-flex justify-content-between mb-2">
+              <span>Subtotal</span>
+              <span>$<c:out value="${cartSubtotal}"/></span>
+            </div>
+            <div class="d-flex justify-content-between mb-2 text-success">
+              <span>Discount</span>
+              <span>−$<c:out value="${discountAmount}"/></span>
+            </div>
+            <hr>
+            <div class="d-flex justify-content-between mb-4">
+              <strong class="fs-5">Total</strong>
+              <strong class="fs-5">$<c:out value="${cartTotal}"/></strong>
+            </div>
+          </div>
 
           <a class="btn btn-outline-secondary"
              href="${pageContext.request.contextPath}/shop">Continue shopping</a>
